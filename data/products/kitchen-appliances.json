@@ -1,255 +1,257 @@
 [
   {
     "asin": "B1000TEST000",
-    "title": "Vitamix Professional Blender",
-    "brand": "Vitamix",
+    "title": "Instant Pot Professional Blender",
+    "brand": "Instant Pot",
     "category": "kitchen-appliances",
     "subcategory": "blenders",
-    "price": 252.37,
-    "listPrice": 296.37,
-    "rating": 4.0,
-    "reviewCount": 1589,
+    "price": 31.73,
+    "listPrice": null,
+    "rating": 3.8,
+    "reviewCount": 6181,
     "imageUrl": "https://picsum.photos/seed/B1000TEST000/600/600",
-    "specs": {
-      "Motor Power": "800W",
-      "Capacity": "64 oz",
-      "Speed Settings": "10"
-    },
-    "features": [
-      "Recipe book included",
-      "Quiet operation technology",
-      "Auto-shutoff safety feature",
-      "LED indicator lights",
-      "Multi-function versatility"
-    ],
-    "affiliateUrl": "https://www.amazon.com/dp/B1000TEST000?tag=gearcompared-20",
-    "lastUpdated": "2026-11-23T17:37:17.450401+00:00"
-  },
-  {
-    "asin": "B1000TEST001",
-    "title": "Breville Personal Blender",
-    "brand": "Breville",
-    "category": "kitchen-appliances",
-    "subcategory": "blenders",
-    "price": 29.87,
-    "listPrice": 33.53,
-    "rating": 4.1,
-    "reviewCount": 1740,
-    "imageUrl": "https://picsum.photos/seed/B1000TEST001/600/600",
     "specs": {
       "Motor Power": "1200W",
       "Capacity": "48 oz",
-      "Speed Settings": "Variable"
+      "Speed Settings": "10"
     },
     "features": [
-      "Quiet operation technology",
-      "Cord storage in base",
       "Auto-shutoff safety feature",
-      "BPA-free materials",
-      "Cool-touch exterior"
+      "Cord storage in base",
+      "Dishwasher-safe parts",
+      "Digital touchscreen controls",
+      "BPA-free materials"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B1000TEST000?tag=gearcompared-20",
+    "lastUpdated": "2026-11-30T18:38:54.186133+00:00"
+  },
+  {
+    "asin": "B1000TEST001",
+    "title": "Breville Food Processor Combo",
+    "brand": "Breville",
+    "category": "kitchen-appliances",
+    "subcategory": "blenders",
+    "price": 285.02,
+    "listPrice": 408.35,
+    "rating": 3.8,
+    "reviewCount": 9692,
+    "imageUrl": "https://picsum.photos/seed/B1000TEST001/600/600",
+    "specs": {
+      "Motor Power": "1000W",
+      "Capacity": "72 oz",
+      "Speed Settings": "6"
+    },
+    "features": [
+      "Overheat protection",
+      "Auto-shutoff safety feature",
+      "Dishwasher-safe parts",
+      "LED indicator lights"
     ],
     "affiliateUrl": "https://www.amazon.com/dp/B1000TEST001?tag=gearcompared-20",
-    "lastUpdated": "2026-11-23T17:37:17.450416+00:00"
+    "lastUpdated": "2026-11-30T18:38:54.186154+00:00"
   },
   {
     "asin": "B1000TEST002",
-    "title": "Vitamix Toaster Oven Air Fryer",
+    "title": "Vitamix XL Air Fryer",
     "brand": "Vitamix",
     "category": "kitchen-appliances",
     "subcategory": "air-fryers",
-    "price": 425.16,
+    "price": 367.15,
     "listPrice": null,
-    "rating": 4.3,
-    "reviewCount": 11343,
+    "rating": 4.2,
+    "reviewCount": 17518,
     "imageUrl": "https://picsum.photos/seed/B1000TEST002/600/600",
     "specs": {
-      "Capacity": "4 qt",
-      "Wattage": "1500W",
-      "Functions": "Air Fry only"
-    },
-    "features": [
-      "Cool-touch exterior",
-      "Multi-function versatility",
-      "Overheat protection"
-    ],
-    "affiliateUrl": "https://www.amazon.com/dp/B1000TEST002?tag=gearcompared-20",
-    "lastUpdated": "2026-11-23T17:37:17.450429+00:00"
-  },
-  {
-    "asin": "B1000TEST003",
-    "title": "Ninja Dual Basket Air Fryer",
-    "brand": "Ninja",
-    "category": "kitchen-appliances",
-    "subcategory": "air-fryers",
-    "price": 237.62,
-    "listPrice": 376.78,
-    "rating": 4.7,
-    "reviewCount": 3182,
-    "imageUrl": "https://picsum.photos/seed/B1000TEST003/600/600",
-    "specs": {
-      "Capacity": "5 qt",
-      "Wattage": "1200W",
-      "Functions": "8-in-1"
+      "Capacity": "6 qt",
+      "Wattage": "1400W",
+      "Functions": "10-in-1"
     },
     "features": [
       "Cord storage in base",
-      "Cool-touch exterior",
+      "Non-slip feet",
+      "Overheat protection"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B1000TEST002?tag=gearcompared-20",
+    "lastUpdated": "2026-11-30T18:38:54.186172+00:00"
+  },
+  {
+    "asin": "B1000TEST003",
+    "title": "Hamilton Beach Dual Basket Air Fryer",
+    "brand": "Hamilton Beach",
+    "category": "kitchen-appliances",
+    "subcategory": "air-fryers",
+    "price": 492.76,
+    "listPrice": 699.7,
+    "rating": 3.7,
+    "reviewCount": 3156,
+    "imageUrl": "https://picsum.photos/seed/B1000TEST003/600/600",
+    "specs": {
+      "Capacity": "10 qt",
+      "Wattage": "1700W",
+      "Functions": "7-in-1"
+    },
+    "features": [
+      "Digital touchscreen controls",
+      "Dishwasher-safe parts",
       "Recipe book included",
-      "Extra-large capacity",
-      "Non-slip feet"
+      "Multi-function versatility"
     ],
     "affiliateUrl": "https://www.amazon.com/dp/B1000TEST003?tag=gearcompared-20",
-    "lastUpdated": "2026-11-23T17:37:17.450442+00:00"
+    "lastUpdated": "2026-11-30T18:38:54.186189+00:00"
   },
   {
     "asin": "B1000TEST004",
-    "title": "KitchenAid Single Serve",
-    "brand": "KitchenAid",
+    "title": "Vitamix Espresso Machine",
+    "brand": "Vitamix",
     "category": "kitchen-appliances",
     "subcategory": "coffee-makers",
-    "price": 450.13,
+    "price": 152.32,
     "listPrice": null,
-    "rating": 4.4,
-    "reviewCount": 12469,
+    "rating": 4.0,
+    "reviewCount": 6227,
     "imageUrl": "https://picsum.photos/seed/B1000TEST004/600/600",
     "specs": {
-      "Brew Size": "12 cup",
+      "Brew Size": "10 cup",
       "Bar Pressure": "19 bar",
       "Grinder": "None"
     },
     "features": [
-      "Auto-shutoff safety feature",
-      "Multi-function versatility",
-      "BPA-free materials"
+      "Dishwasher-safe parts",
+      "Cool-touch exterior",
+      "Extra-large capacity",
+      "Digital touchscreen controls",
+      "Quiet operation technology"
     ],
     "affiliateUrl": "https://www.amazon.com/dp/B1000TEST004?tag=gearcompared-20",
-    "lastUpdated": "2026-11-23T17:37:17.450455+00:00"
+    "lastUpdated": "2026-11-30T18:38:54.186208+00:00"
   },
   {
     "asin": "B1000TEST005",
-    "title": "KitchenAid Pour-Over",
-    "brand": "KitchenAid",
+    "title": "De'Longhi Drip Coffee Maker",
+    "brand": "De'Longhi",
     "category": "kitchen-appliances",
     "subcategory": "coffee-makers",
-    "price": 397.38,
-    "listPrice": null,
-    "rating": 4.9,
-    "reviewCount": 24527,
+    "price": 432.12,
+    "listPrice": 525.63,
+    "rating": 4.7,
+    "reviewCount": 3502,
     "imageUrl": "https://picsum.photos/seed/B1000TEST005/600/600",
     "specs": {
-      "Brew Size": "12 cup",
-      "Bar Pressure": "19 bar",
+      "Brew Size": "8 cup",
+      "Bar Pressure": "9 bar",
       "Grinder": "Built-in"
     },
     "features": [
-      "Dishwasher-safe parts",
-      "One-touch presets",
-      "Auto-shutoff safety feature"
+      "BPA-free materials",
+      "Multi-function versatility",
+      "LED indicator lights",
+      "Quiet operation technology",
+      "Non-slip feet"
     ],
     "affiliateUrl": "https://www.amazon.com/dp/B1000TEST005?tag=gearcompared-20",
-    "lastUpdated": "2026-11-23T17:37:17.450466+00:00"
+    "lastUpdated": "2026-11-30T18:38:54.186225+00:00"
   },
   {
     "asin": "B1000TEST006",
-    "title": "Instant Pot Bowl-Lift Stand Mixer",
-    "brand": "Instant Pot",
+    "title": "Ninja Mini Stand Mixer",
+    "brand": "Ninja",
     "category": "kitchen-appliances",
     "subcategory": "stand-mixers",
-    "price": 322.14,
-    "listPrice": 448.79,
-    "rating": 4.0,
-    "reviewCount": 19717,
+    "price": 427.65,
+    "listPrice": null,
+    "rating": 4.8,
+    "reviewCount": 22119,
     "imageUrl": "https://picsum.photos/seed/B1000TEST006/600/600",
     "specs": {
-      "Bowl Size": "7 qt",
-      "Motor Wattage": "575W",
-      "Attachments": "7"
+      "Bowl Size": "6 qt",
+      "Motor Wattage": "300W",
+      "Attachments": "5"
     },
     "features": [
-      "Auto-shutoff safety feature",
-      "Quiet operation technology",
-      "Cord storage in base",
+      "Multi-function versatility",
+      "Non-slip feet",
+      "LED indicator lights",
       "Dishwasher-safe parts",
-      "Multi-function versatility"
+      "Auto-shutoff safety feature"
     ],
     "affiliateUrl": "https://www.amazon.com/dp/B1000TEST006?tag=gearcompared-20",
-    "lastUpdated": "2026-11-23T17:37:17.450480+00:00"
+    "lastUpdated": "2026-11-30T18:38:54.186242+00:00"
   },
   {
     "asin": "B1000TEST007",
-    "title": "Vitamix Mini Stand Mixer",
-    "brand": "Vitamix",
+    "title": "Hamilton Beach Mini Stand Mixer",
+    "brand": "Hamilton Beach",
     "category": "kitchen-appliances",
     "subcategory": "stand-mixers",
-    "price": 73.43,
-    "listPrice": 86.46,
-    "rating": 3.9,
-    "reviewCount": 20207,
+    "price": 482.46,
+    "listPrice": null,
+    "rating": 4.7,
+    "reviewCount": 23238,
     "imageUrl": "https://picsum.photos/seed/B1000TEST007/600/600",
     "specs": {
-      "Bowl Size": "5 qt",
-      "Motor Wattage": "500W",
-      "Attachments": "10"
+      "Bowl Size": "6 qt",
+      "Motor Wattage": "575W",
+      "Attachments": "5"
     },
     "features": [
-      "One-touch presets",
-      "BPA-free materials",
-      "Extra-large capacity",
+      "Cool-touch exterior",
       "Recipe book included",
-      "Multi-function versatility"
+      "Quiet operation technology",
+      "LED indicator lights",
+      "Overheat protection"
     ],
     "affiliateUrl": "https://www.amazon.com/dp/B1000TEST007?tag=gearcompared-20",
-    "lastUpdated": "2026-11-23T17:37:17.450493+00:00"
+    "lastUpdated": "2026-11-30T18:38:54.186258+00:00"
   },
   {
     "asin": "B1000TEST008",
-    "title": "Vitamix 4-Slice Toaster",
-    "brand": "Vitamix",
+    "title": "KitchenAid Smart Toaster",
+    "brand": "KitchenAid",
     "category": "kitchen-appliances",
     "subcategory": "toasters",
-    "price": 104.26,
+    "price": 127.39,
     "listPrice": null,
-    "rating": 4.4,
-    "reviewCount": 4372,
+    "rating": 4.3,
+    "reviewCount": 26352,
     "imageUrl": "https://picsum.photos/seed/B1000TEST008/600/600",
     "specs": {
-      "Slots": "4",
-      "Settings": "6 shade",
-      "Material": "Brushed Metal"
-    },
-    "features": [
-      "Overheat protection",
-      "Digital touchscreen controls",
-      "LED indicator lights",
-      "Dishwasher-safe parts"
-    ],
-    "affiliateUrl": "https://www.amazon.com/dp/B1000TEST008?tag=gearcompared-20",
-    "lastUpdated": "2026-11-23T17:37:17.450505+00:00"
-  },
-  {
-    "asin": "B1000TEST009",
-    "title": "De'Longhi Toaster Oven",
-    "brand": "De'Longhi",
-    "category": "kitchen-appliances",
-    "subcategory": "toasters",
-    "price": 320.8,
-    "listPrice": 409.07,
-    "rating": 4.6,
-    "reviewCount": 19731,
-    "imageUrl": "https://picsum.photos/seed/B1000TEST009/600/600",
-    "specs": {
-      "Slots": "4",
+      "Slots": "2",
       "Settings": "Bagel/Defrost",
       "Material": "Stainless Steel"
     },
     "features": [
-      "BPA-free materials",
-      "Cool-touch exterior",
-      "Dishwasher-safe parts",
+      "Extra-large capacity",
+      "LED indicator lights",
+      "Digital touchscreen controls",
       "One-touch presets",
-      "Recipe book included"
+      "Cool-touch exterior"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B1000TEST008?tag=gearcompared-20",
+    "lastUpdated": "2026-11-30T18:38:54.186273+00:00"
+  },
+  {
+    "asin": "B1000TEST009",
+    "title": "De'Longhi 4-Slice Toaster",
+    "brand": "De'Longhi",
+    "category": "kitchen-appliances",
+    "subcategory": "toasters",
+    "price": 221.52,
+    "listPrice": 295.24,
+    "rating": 3.7,
+    "reviewCount": 13947,
+    "imageUrl": "https://picsum.photos/seed/B1000TEST009/600/600",
+    "specs": {
+      "Slots": "2",
+      "Settings": "7 shade",
+      "Material": "Retro"
+    },
+    "features": [
+      "Cool-touch exterior",
+      "Extra-large capacity",
+      "BPA-free materials",
+      "Non-slip feet"
     ],
     "affiliateUrl": "https://www.amazon.com/dp/B1000TEST009?tag=gearcompared-20",
-    "lastUpdated": "2026-11-23T17:37:17.450517+00:00"
+    "lastUpdated": "2026-11-30T18:38:54.186289+00:00"
   }
 ]
