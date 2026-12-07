@@ -1,281 +1,286 @@
 [
   {
     "asin": "B0000TEST000",
-    "title": "FEZIBO Core Standing Desk",
-    "brand": "FEZIBO",
+    "title": "Fully L-Shaped Standing Desk",
+    "brand": "Fully",
     "category": "standing-desks",
     "subcategory": null,
-    "price": 833.11,
+    "price": 786.23,
     "listPrice": null,
-    "rating": 4.2,
-    "reviewCount": 5112,
+    "rating": 4.4,
+    "reviewCount": 518,
     "imageUrl": "https://picsum.photos/seed/B0000TEST000/600/600",
     "specs": {
-      "Height Range": "29\" - 48\"",
-      "Weight Capacity": "200 lbs",
-      "Desktop Size": "72\" x 30\"",
+      "Height Range": "25.5\" - 51\"",
+      "Weight Capacity": "250 lbs",
+      "Desktop Size": "60\" x 30\"",
       "Material": "White Laminate",
       "Motor Type": "Dual Motor",
-      "RPM": "Medium"
-    },
-    "features": [
-      "LED display with height readout",
-      "Adjustable leveling feet",
-      "Ergonomic curved front edge",
-      "Electric height adjustment with memory presets"
-    ],
-    "affiliateUrl": "https://www.amazon.com/dp/B0000TEST000?tag=gearcompared-20",
-    "lastUpdated": "2026-11-30T18:38:54.185909+00:00"
-  },
-  {
-    "asin": "B0000TEST001",
-    "title": "Autonomous Pro Standing Desk",
-    "brand": "Autonomous",
-    "category": "standing-desks",
-    "subcategory": null,
-    "price": 750.08,
-    "listPrice": null,
-    "rating": 4.7,
-    "reviewCount": 9200,
-    "imageUrl": "https://picsum.photos/seed/B0000TEST001/600/600",
-    "specs": {
-      "Height Range": "29\" - 48\"",
-      "Weight Capacity": "350 lbs",
-      "Desktop Size": "60\" x 24\"",
-      "Material": "White Laminate",
-      "Motor Type": "Crank",
-      "RPM": "Quiet-Drive"
-    },
-    "features": [
-      "Programmable height settings",
-      "Quick 10-minute assembly",
-      "Adjustable leveling feet",
-      "LED display with height readout"
-    ],
-    "affiliateUrl": "https://www.amazon.com/dp/B0000TEST001?tag=gearcompared-20",
-    "lastUpdated": "2026-11-30T18:38:54.185948+00:00"
-  },
-  {
-    "asin": "B0000TEST002",
-    "title": "Autonomous SmartDesk Standing Desk",
-    "brand": "Autonomous",
-    "category": "standing-desks",
-    "subcategory": null,
-    "price": 392.26,
-    "listPrice": null,
-    "rating": 4.3,
-    "reviewCount": 10366,
-    "imageUrl": "https://picsum.photos/seed/B0000TEST002/600/600",
-    "specs": {
-      "Height Range": "27\" - 45\"",
-      "Weight Capacity": "250 lbs",
-      "Desktop Size": "48\" x 30\"",
-      "Material": "Black Laminate",
-      "Motor Type": "Single Motor",
       "RPM": "Standard"
     },
     "features": [
+      "Electric height adjustment with memory presets",
+      "15-year warranty on frame",
       "Spill-resistant surface coating",
-      "Crossbar for extra stability",
-      "Electric height adjustment with memory presets"
+      "Child lock safety feature",
+      "Adjustable leveling feet"
     ],
-    "affiliateUrl": "https://www.amazon.com/dp/B0000TEST002?tag=gearcompared-20",
-    "lastUpdated": "2026-11-30T18:38:54.185971+00:00"
+    "affiliateUrl": "https://www.amazon.com/dp/B0000TEST000?tag=gearcompared-20",
+    "lastUpdated": "2026-12-07T18:43:38.169408+00:00"
   },
   {
-    "asin": "B0000TEST003",
-    "title": "FlexiSpot Elite Standing Desk",
-    "brand": "FlexiSpot",
+    "asin": "B0000TEST001",
+    "title": "FEZIBO L-Shaped Standing Desk",
+    "brand": "FEZIBO",
     "category": "standing-desks",
     "subcategory": null,
-    "price": 208.88,
-    "listPrice": 265.54,
-    "rating": 4.0,
-    "reviewCount": 12429,
-    "imageUrl": "https://picsum.photos/seed/B0000TEST003/600/600",
+    "price": 606.16,
+    "listPrice": 787.0,
+    "rating": 4.5,
+    "reviewCount": 1772,
+    "imageUrl": "https://picsum.photos/seed/B0000TEST001/600/600",
     "specs": {
-      "Height Range": "24\" - 50\"",
-      "Weight Capacity": "355 lbs",
-      "Desktop Size": "55\" x 28\"",
-      "Material": "White Laminate",
-      "Motor Type": "Single Motor",
-      "RPM": "Quiet-Drive"
-    },
-    "features": [
-      "Integrated USB charging ports",
-      "Crossbar for extra stability",
-      "Programmable height settings",
-      "Electric height adjustment with memory presets"
-    ],
-    "affiliateUrl": "https://www.amazon.com/dp/B0000TEST003?tag=gearcompared-20",
-    "lastUpdated": "2026-11-30T18:38:54.185992+00:00"
-  },
-  {
-    "asin": "B0000TEST004",
-    "title": "Autonomous Core Standing Desk",
-    "brand": "Autonomous",
-    "category": "standing-desks",
-    "subcategory": null,
-    "price": 465.53,
-    "listPrice": null,
-    "rating": 4.1,
-    "reviewCount": 12099,
-    "imageUrl": "https://picsum.photos/seed/B0000TEST004/600/600",
-    "specs": {
-      "Height Range": "29\" - 48\"",
+      "Height Range": "25.5\" - 51\"",
       "Weight Capacity": "350 lbs",
       "Desktop Size": "72\" x 30\"",
-      "Material": "Walnut",
-      "Motor Type": "Dual Motor",
+      "Material": "Black Laminate",
+      "Motor Type": "Pneumatic",
       "RPM": "Medium"
     },
     "features": [
       "Whisper-quiet motor operation",
-      "LED display with height readout",
-      "Programmable height settings"
+      "Ergonomic curved front edge",
+      "Adjustable leveling feet",
+      "15-year warranty on frame",
+      "Electric height adjustment with memory presets"
     ],
-    "affiliateUrl": "https://www.amazon.com/dp/B0000TEST004?tag=gearcompared-20",
-    "lastUpdated": "2026-11-30T18:38:54.186011+00:00"
+    "affiliateUrl": "https://www.amazon.com/dp/B0000TEST001?tag=gearcompared-20",
+    "lastUpdated": "2026-12-07T18:43:38.169454+00:00"
   },
   {
-    "asin": "B0000TEST005",
-    "title": "ApexDesk Jarvis Standing Desk",
-    "brand": "ApexDesk",
+    "asin": "B0000TEST002",
+    "title": "Uplift SmartDesk Standing Desk",
+    "brand": "Uplift",
     "category": "standing-desks",
     "subcategory": null,
-    "price": 334.66,
+    "price": 496.18,
     "listPrice": null,
     "rating": 4.6,
-    "reviewCount": 6111,
-    "imageUrl": "https://picsum.photos/seed/B0000TEST005/600/600",
+    "reviewCount": 11374,
+    "imageUrl": "https://picsum.photos/seed/B0000TEST002/600/600",
     "specs": {
-      "Height Range": "29\" - 48\"",
-      "Weight Capacity": "150 lbs",
-      "Desktop Size": "60\" x 30\"",
-      "Material": "Oak",
-      "Motor Type": "Single Motor",
-      "RPM": "Medium"
-    },
-    "features": [
-      "Anti-collision technology",
-      "Programmable height settings",
-      "Integrated USB charging ports",
-      "Electric height adjustment with memory presets",
-      "Ergonomic curved front edge"
-    ],
-    "affiliateUrl": "https://www.amazon.com/dp/B0000TEST005?tag=gearcompared-20",
-    "lastUpdated": "2026-11-30T18:38:54.186032+00:00"
-  },
-  {
-    "asin": "B0000TEST006",
-    "title": "Autonomous Essential Standing Desk",
-    "brand": "Autonomous",
-    "category": "standing-desks",
-    "subcategory": null,
-    "price": 469.05,
-    "listPrice": null,
-    "rating": 4.3,
-    "reviewCount": 6916,
-    "imageUrl": "https://picsum.photos/seed/B0000TEST006/600/600",
-    "specs": {
-      "Height Range": "27\" - 45\"",
-      "Weight Capacity": "150 lbs",
-      "Desktop Size": "72\" x 30\"",
-      "Material": "Bamboo",
-      "Motor Type": "Single Motor",
+      "Height Range": "24\" - 50\"",
+      "Weight Capacity": "350 lbs",
+      "Desktop Size": "60\" x 24\"",
+      "Material": "Black Laminate",
+      "Motor Type": "Pneumatic",
       "RPM": "Standard"
     },
     "features": [
-      "Integrated USB charging ports",
+      "Programmable height settings",
       "Anti-collision technology",
-      "Cable management tray included",
-      "Adjustable leveling feet",
-      "15-year warranty on frame"
+      "Quick 10-minute assembly",
+      "Child lock safety feature"
     ],
-    "affiliateUrl": "https://www.amazon.com/dp/B0000TEST006?tag=gearcompared-20",
-    "lastUpdated": "2026-11-30T18:38:54.186051+00:00"
+    "affiliateUrl": "https://www.amazon.com/dp/B0000TEST002?tag=gearcompared-20",
+    "lastUpdated": "2026-12-07T18:43:38.169481+00:00"
   },
   {
-    "asin": "B0000TEST007",
+    "asin": "B0000TEST003",
+    "title": "Vari Stand Up Standing Desk",
+    "brand": "Vari",
+    "category": "standing-desks",
+    "subcategory": null,
+    "price": 850.98,
+    "listPrice": null,
+    "rating": 4.1,
+    "reviewCount": 1907,
+    "imageUrl": "https://picsum.photos/seed/B0000TEST003/600/600",
+    "specs": {
+      "Height Range": "25.5\" - 51\"",
+      "Weight Capacity": "250 lbs",
+      "Desktop Size": "60\" x 30\"",
+      "Material": "Oak",
+      "Motor Type": "Dual Motor",
+      "RPM": "Quiet-Drive"
+    },
+    "features": [
+      "Child lock safety feature",
+      "Spill-resistant surface coating",
+      "Crossbar for extra stability",
+      "Electric height adjustment with memory presets"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B0000TEST003?tag=gearcompared-20",
+    "lastUpdated": "2026-12-07T18:43:38.169503+00:00"
+  },
+  {
+    "asin": "B0000TEST004",
+    "title": "Autonomous V2 Standing Desk",
+    "brand": "Autonomous",
+    "category": "standing-desks",
+    "subcategory": null,
+    "price": 361.43,
+    "listPrice": 467.18,
+    "rating": 4.5,
+    "reviewCount": 7617,
+    "imageUrl": "https://picsum.photos/seed/B0000TEST004/600/600",
+    "specs": {
+      "Height Range": "24\" - 50\"",
+      "Weight Capacity": "355 lbs",
+      "Desktop Size": "48\" x 24\"",
+      "Material": "Oak",
+      "Motor Type": "Single Motor",
+      "RPM": "High"
+    },
+    "features": [
+      "Cable management tray included",
+      "Adjustable leveling feet",
+      "Spill-resistant surface coating",
+      "Ergonomic curved front edge"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B0000TEST004?tag=gearcompared-20",
+    "lastUpdated": "2026-12-07T18:43:38.169527+00:00"
+  },
+  {
+    "asin": "B0000TEST005",
+    "title": "Fully ELX Standing Desk",
+    "brand": "Fully",
+    "category": "standing-desks",
+    "subcategory": null,
+    "price": 669.25,
+    "listPrice": 887.0,
+    "rating": 4.9,
+    "reviewCount": 3399,
+    "imageUrl": "https://picsum.photos/seed/B0000TEST005/600/600",
+    "specs": {
+      "Height Range": "25.5\" - 51\"",
+      "Weight Capacity": "300 lbs",
+      "Desktop Size": "55\" x 28\"",
+      "Material": "Bamboo",
+      "Motor Type": "Dual Motor",
+      "RPM": "Standard"
+    },
+    "features": [
+      "Spill-resistant surface coating",
+      "Child lock safety feature",
+      "Integrated USB charging ports"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B0000TEST005?tag=gearcompared-20",
+    "lastUpdated": "2026-12-07T18:43:38.169553+00:00"
+  },
+  {
+    "asin": "B0000TEST006",
     "title": "SHW Jarvis Standing Desk",
     "brand": "SHW",
     "category": "standing-desks",
     "subcategory": null,
-    "price": 805.41,
-    "listPrice": null,
-    "rating": 4.7,
-    "reviewCount": 11326,
-    "imageUrl": "https://picsum.photos/seed/B0000TEST007/600/600",
+    "price": 890.36,
+    "listPrice": 1030.96,
+    "rating": 4.8,
+    "reviewCount": 4291,
+    "imageUrl": "https://picsum.photos/seed/B0000TEST006/600/600",
     "specs": {
       "Height Range": "25.5\" - 51\"",
-      "Weight Capacity": "275 lbs",
+      "Weight Capacity": "250 lbs",
       "Desktop Size": "48\" x 30\"",
       "Material": "Walnut",
-      "Motor Type": "Pneumatic",
-      "RPM": "Quiet-Drive"
+      "Motor Type": "Crank",
+      "RPM": "Standard"
     },
     "features": [
-      "Ergonomic curved front edge",
+      "Electric height adjustment with memory presets",
+      "Cable management tray included",
       "Crossbar for extra stability",
-      "Electric height adjustment with memory presets"
+      "Child lock safety feature",
+      "Integrated USB charging ports"
     ],
-    "affiliateUrl": "https://www.amazon.com/dp/B0000TEST007?tag=gearcompared-20",
-    "lastUpdated": "2026-11-30T18:38:54.186067+00:00"
+    "affiliateUrl": "https://www.amazon.com/dp/B0000TEST006?tag=gearcompared-20",
+    "lastUpdated": "2026-12-07T18:43:38.169578+00:00"
   },
   {
-    "asin": "B0000TEST008",
-    "title": "Uplift Essential Standing Desk",
+    "asin": "B0000TEST007",
+    "title": "Uplift Core Standing Desk",
     "brand": "Uplift",
     "category": "standing-desks",
     "subcategory": null,
-    "price": 333.43,
-    "listPrice": null,
+    "price": 581.79,
+    "listPrice": 702.38,
     "rating": 4.8,
-    "reviewCount": 926,
+    "reviewCount": 5626,
+    "imageUrl": "https://picsum.photos/seed/B0000TEST007/600/600",
+    "specs": {
+      "Height Range": "28\" - 47.5\"",
+      "Weight Capacity": "250 lbs",
+      "Desktop Size": "60\" x 30\"",
+      "Material": "Reclaimed Wood",
+      "Motor Type": "Dual Motor",
+      "RPM": "High"
+    },
+    "features": [
+      "LED display with height readout",
+      "Adjustable leveling feet",
+      "Electric height adjustment with memory presets",
+      "Ergonomic curved front edge",
+      "Cable management tray included"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B0000TEST007?tag=gearcompared-20",
+    "lastUpdated": "2026-12-07T18:43:38.169601+00:00"
+  },
+  {
+    "asin": "B0000TEST008",
+    "title": "Vari Pro Standing Desk",
+    "brand": "Vari",
+    "category": "standing-desks",
+    "subcategory": null,
+    "price": 844.7,
+    "listPrice": 1258.71,
+    "rating": 3.8,
+    "reviewCount": 3980,
     "imageUrl": "https://picsum.photos/seed/B0000TEST008/600/600",
     "specs": {
-      "Height Range": "27\" - 45\"",
-      "Weight Capacity": "200 lbs",
-      "Desktop Size": "55\" x 28\"",
+      "Height Range": "28\" - 47.5\"",
+      "Weight Capacity": "355 lbs",
+      "Desktop Size": "60\" x 24\"",
       "Material": "Oak",
       "Motor Type": "Pneumatic",
       "RPM": "High"
     },
     "features": [
       "Adjustable leveling feet",
-      "15-year warranty on frame",
+      "Quick 10-minute assembly",
+      "Crossbar for extra stability",
       "Programmable height settings"
     ],
     "affiliateUrl": "https://www.amazon.com/dp/B0000TEST008?tag=gearcompared-20",
-    "lastUpdated": "2026-11-30T18:38:54.186083+00:00"
+    "lastUpdated": "2026-12-07T18:43:38.169622+00:00"
   },
   {
     "asin": "B0000TEST009",
-    "title": "FEZIBO Pro Standing Desk",
+    "title": "FEZIBO Core Standing Desk",
     "brand": "FEZIBO",
     "category": "standing-desks",
     "subcategory": null,
-    "price": 428.02,
-    "listPrice": null,
+    "price": 462.7,
+    "listPrice": 525.67,
     "rating": 4.7,
-    "reviewCount": 2674,
+    "reviewCount": 237,
     "imageUrl": "https://picsum.photos/seed/B0000TEST009/600/600",
     "specs": {
-      "Height Range": "28\" - 47.5\"",
-      "Weight Capacity": "355 lbs",
-      "Desktop Size": "60\" x 30\"",
-      "Material": "Bamboo",
-      "Motor Type": "Pneumatic",
-      "RPM": "Quiet-Drive"
+      "Height Range": "24\" - 50\"",
+      "Weight Capacity": "275 lbs",
+      "Desktop Size": "48\" x 30\"",
+      "Material": "Oak",
+      "Motor Type": "Dual Motor",
+      "RPM": "High"
     },
     "features": [
-      "Cable management tray included",
-      "Integrated USB charging ports",
       "Adjustable leveling feet",
-      "Whisper-quiet motor operation",
-      "Crossbar for extra stability"
+      "Spill-resistant surface coating",
+      "Child lock safety feature",
+      "Programmable height settings",
+      "Electric height adjustment with memory presets"
     ],
     "affiliateUrl": "https://www.amazon.com/dp/B0000TEST009?tag=gearcompared-20",
-    "lastUpdated": "2026-11-30T18:38:54.186101+00:00"
+    "lastUpdated": "2026-12-07T18:43:38.169642+00:00"
   }
 ]
